@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hoshii Nexus – Expérimentez Peace-Bot dans votre navigateur</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-nav">
+        <div class="logo">Peace<span>Bot</span></div>
+        <ul>
+          <li><a href="#experience">Expérience</a></li>
+          <li><a href="#roll">Roll Simulator</a></li>
+          <li><a href="#expeditions">Expéditions</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+        </ul>
+        <a class="cta" href="https://discord.com" target="_blank" rel="noreferrer">Rejoindre le serveur</a>
+      </nav>
+      <div class="hero-content" id="experience">
+        <div class="hero-text">
+          <h1>Plongez dans le Nexus Hoshii</h1>
+          <p>
+            Une interface web ultra stylisée pour faire vivre Peace-Bot en dehors de Discord : tirages animés, expéditions
+            scénarisées et vision stratégique centralisée.
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="#roll">Lancer un roll</a>
+            <a class="secondary" href="#expeditions">Planifier une mission</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?auto=format&fit=crop&w=900&q=80" alt="Illustration néon futuriste" />
+          <div class="floating-card">
+            <span class="rarity">UR</span>
+            <h3>Shalltear Bloodfallen</h3>
+            <p>Rareté : Ultra Rare · Série : Overlord</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="feature-grid" aria-labelledby="feature-title">
+        <h2 id="feature-title">Pourquoi ce portail ?</h2>
+        <div class="grid">
+          <article>
+            <h3>🎴 Rolls immersifs</h3>
+            <p>Retrouvez toute l'émotion du gacha avec des cartes qui prennent vie, des animations néon et un suivi des prints.</p>
+          </article>
+          <article>
+            <h3>🛰️ Expéditions scénarisées</h3>
+            <p>Suivez vos missions `scout`, `voyage` ou `abyss` et visualisez les chances de réussite directement depuis votre navigateur.</p>
+          </article>
+          <article>
+            <h3>🌟 Vision communautaire</h3>
+            <p>Votez pour les futures fonctionnalités, découvrez la roadmap et partagez vos idées sans quitter la plateforme.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="roll-simulator" id="roll" aria-labelledby="roll-title">
+        <div class="section-header">
+          <h2 id="roll-title">Simulateur de Roll</h2>
+          <p>Appuyez sur « Roll » pour obtenir une carte pseudo-aléatoire inspirée des taux du bot.</p>
+        </div>
+        <div class="roll-wrapper">
+          <div class="card-display" role="group" aria-live="polite">
+            <div class="card-art" id="cardArt"></div>
+            <div class="card-info">
+              <span class="rarity-tag" id="cardRarity">—</span>
+              <h3 id="cardName">Clique sur Roll !</h3>
+              <p id="cardSeries">Prêt à révéler ta prochaine star.</p>
+              <div class="print-info">
+                <span>Print prévu</span>
+                <strong id="cardPrint">#000</strong>
+              </div>
+            </div>
+          </div>
+          <button class="roll-button" id="rollButton">🎲 Roll</button>
+        </div>
+      </section>
+
+      <section class="expedition-board" id="expeditions" aria-labelledby="expedition-title">
+        <div class="section-header">
+          <h2 id="expedition-title">Tableau d'expédition</h2>
+          <p>Planifiez vos missions et visualisez en un coup d'œil la progression de votre flotte.</p>
+        </div>
+        <div class="expedition-grid">
+          <article class="expedition-card" data-difficulty="scout">
+            <header>
+              <span>🌠</span>
+              <h3>Reconnaissance Stellaire</h3>
+            </header>
+            <p>20 min · 90% de réussite · 140-260 🪙 / 2-4 🔹</p>
+            <div class="progress">
+              <div class="bar" data-progress="0"></div>
+            </div>
+            <footer>
+              <button class="launch" data-difficulty="scout">Programmer</button>
+              <span class="eta" data-difficulty="scout">Prête</span>
+            </footer>
+          </article>
+          <article class="expedition-card" data-difficulty="voyage">
+            <header>
+              <span>🚀</span>
+              <h3>Voyage des Mirages</h3>
+            </header>
+            <p>1 h · 78% de réussite · 320-520 🪙 / 4-7 🔹</p>
+            <div class="progress">
+              <div class="bar" data-progress="0"></div>
+            </div>
+            <footer>
+              <button class="launch" data-difficulty="voyage">Décoller</button>
+              <span class="eta" data-difficulty="voyage">En attente</span>
+            </footer>
+          </article>
+          <article class="expedition-card" data-difficulty="abyss">
+            <header>
+              <span>💎</span>
+              <h3>Fracture de l'Abysse</h3>
+            </header>
+            <p>3 h · 62% de réussite · 650-1100 🪙 / 8-14 🔹</p>
+            <div class="progress">
+              <div class="bar" data-progress="0"></div>
+            </div>
+            <footer>
+              <button class="launch" data-difficulty="abyss">Affronter</button>
+              <span class="eta" data-difficulty="abyss">Repos</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <section class="roadmap" id="roadmap" aria-labelledby="roadmap-title">
+        <div class="section-header">
+          <h2 id="roadmap-title">Vision & Roadmap</h2>
+          <p>Un aperçu des fonctionnalités fraîchement ajoutées et celles que la communauté réclame.</p>
+        </div>
+        <div class="roadmap-columns">
+          <div class="column">
+            <h3>🚀 Disponible maintenant</h3>
+            <ul>
+              <li>Expéditions astrales avec bonus de série</li>
+              <li>Simulateur de roll avec prints prévisionnels</li>
+              <li>Portail web responsive et accessible</li>
+            </ul>
+          </div>
+          <div class="column">
+            <h3>🛠️ En développement</h3>
+            <ul>
+              <li>Événements saisonniers coopératifs</li>
+              <li>Forge d'alt-arts via fragments rares</li>
+              <li>Chapitres narratifs multi-choix</li>
+            </ul>
+          </div>
+          <div class="column">
+            <h3>💡 Suggestions populaires</h3>
+            <ul>
+              <li>Mode Photo pour partager ses cartes favorites</li>
+              <li>Classements dédiés aux expéditions</li>
+              <li>Support complet mobile & manette</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Peace-Bot · Créé avec ❤️ par la communauté. Retrouvez le bot sur Discord et sur le portail web.</p>
+      <a class="footer-link" href="https://github.com" target="_blank" rel="noreferrer">Contribuer au projet</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

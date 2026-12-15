@@ -1,0 +1,14 @@
+# Secrets et configuration locale
+.env
+configuration.json
+
+# Données générées à l'exécution
+*.db
+shop_data.json
+drops/
+
+# IDE / Python
+.idea/
+.vscode/
+__pycache__/
+*.pyc
